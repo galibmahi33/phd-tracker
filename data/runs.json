@@ -207,5 +207,18 @@
   "merged": 1,
   "pending": 0,
   "errors": []
+ },
+ {
+  "at": "2026-12-02T18:16:11+00:00",
+  "collected": 84,
+  "new_candidates": 13,
+  "already_seen": 64,
+  "filtered_out": 7,
+  "sent_to_claude": 13,
+  "accepted": 8,
+  "merged": 1,
+  "rejected": 3,
+  "pending": 1,
+  "errors": []
  }
 ]

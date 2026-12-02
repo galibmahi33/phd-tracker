@@ -2386,5 +2386,84 @@
   "d": "2026-11-25",
   "s": "rejected",
   "why": "Seeks trainee affiliates for an education team, not a graduate admission or funded position"
+ },
+ "li:7530666439825866752": {
+  "d": "2026-12-02",
+  "s": "filtered"
+ },
+ "li:7531079299257286656": {
+  "d": "2026-12-02",
+  "s": "filtered"
+ },
+ "li:7533673772407750657": {
+  "d": "2026-12-02",
+  "s": "filtered"
+ },
+ "li:7529746921100525569": {
+  "d": "2026-12-02",
+  "s": "filtered"
+ },
+ "li:7529170434513084416": {
+  "d": "2026-12-02",
+  "s": "filtered"
+ },
+ "li:7529074486025969664": {
+  "d": "2026-12-02",
+  "s": "filtered"
+ },
+ "url:https://x.com/MindBrainCenter": {
+  "d": "2026-12-02",
+  "s": "filtered"
+ },
+ "li:7529476167314092032": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7531723855006986241": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7530159638059757569": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7533483021648379906": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7533464337538007040": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7531342864362950658": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7529082948109889536": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7530848568924966912": {
+  "d": "2026-12-02",
+  "s": "rejected",
+  "why": "Remote CBCT research assistant job with no stated graduate admission pathway."
+ },
+ "li:7530971050243760129": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "li:7530889929690673152": {
+  "d": "2026-12-02",
+  "s": "rejected",
+  "why": "Consultancy advertising for PhD application services, not a specific opening."
+ },
+ "li:7532295170873102336": {
+  "d": "2026-12-02",
+  "s": "accepted"
+ },
+ "url:https://ysph.yale.edu/school-of-public-health/graduate-programs/master-of-science-in-public-health-msph/health-informatics": {
+  "d": "2026-12-02",
+  "s": "rejected",
+  "why": "General program webpage for an MSPH Health Informatics degree; no funded opening, recruitment announcement, or deadline "
  }
 }

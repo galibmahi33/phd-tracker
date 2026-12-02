@@ -1,5 +1,318 @@
 [
  {
+  "id": "li:7529476167314092032",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-11-20",
+  "poster_name": "Medical Image Computing (MIC) @DKFZ",
+  "poster_type": "organization",
+  "role": "PhD student",
+  "university": "German Cancer Research Center (DKFZ)",
+  "lab": "Division of Medical Image Computing",
+  "country": "Germany",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Agentic AI",
+   "Reinforcement Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "The Division of Medical Image Computing at DKFZ is recruiting PhD students for 3-year positions in medical imaging AI. Topics include agentic AI and reinforcement learning.",
+  "relevance": 35,
+  "relevance_reason": "Strong medical imaging topic match, but the position is in Germany, which is outside the target countries.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/medical-image-computing_agenticai-reinforcementlearning-phdpositions-activity-7529476167314092032-m9HE",
+  "profile_url": "https://www.linkedin.com/company/medical-image-computing/",
+  "title": "Medical Image Computing (MIC) @DKFZ German Cancer ...",
+  "snippet": "... Medical Imaging! The Division of Medical Image Computing at ... PhD positions for 3 years Interested in joining ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/medical-image-computing_agenticai-reinforcementlearning-phdpositions-activity-7529476167314092032-m9HE",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7531723855006986241",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-11-26",
+  "poster_name": "Henkjan Huisman",
+  "poster_type": "person",
+  "role": "PhD student",
+  "university": "",
+  "lab": "",
+  "country": "Netherlands",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Deep Learning",
+   "MRI"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "PhD position 'Deep learning for Prostate MRI Intervention guidance'. The post is linked to a medical imaging benchmarks project.",
+  "relevance": 32,
+  "relevance_reason": "Good medical imaging deep learning match, but the position is in the Netherlands, outside the target countries.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/henkjan-huisman-28a7b34b_artificial-intelligence-for-prostate-cancer-activity-7531723855006986241-ybuC",
+  "profile_url": "https://www.linkedin.com/in/henkjan-huisman-28a7b34b/",
+  "title": "Henkjan Huisman's Post",
+  "snippet": "... Medical Imaging, as part of From Model Building to Benchmarks: Building ... PhD position 'Deep learning for Prostate MRI Intervention guidance'. Henkjan ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/henkjan-huisman-28a7b34b_artificial-intelligence-for-prostate-cancer-activity-7531723855006986241-ybuC",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7533483021648379906",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-12-01",
+  "poster_name": "Chris Rodgers",
+  "poster_type": "person",
+  "role": "PhD student",
+  "university": "University of Cambridge",
+  "lab": "Clinical Neurosciences / Siemens collaboration",
+  "country": "UK",
+  "research_areas": [
+   "MRI Physics",
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Funded PhD studentship in 7T MRI physics at the University of Cambridge with Siemens. Suits students with a strong quantitative background.",
+  "relevance": 25,
+  "relevance_reason": "MRI physics is only partly related to the applicant's AI focus, and the position is in the UK.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/chris-rodgers-84b630b5_phd-in-clinical-neurosciences-activity-7533483021648379906-LuUU",
+  "profile_url": "https://www.linkedin.com/in/chris-rodgers-84b630b5/",
+  "title": "Chris Rodgers' Post - PhD in Clinical Neurosciences",
+  "snippet": "FUNDED PhD studentship – 7T MRI Physics – University of Cambridge & Siemens ... CT or structural MRI. This project will suit students with a strong ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/chris-rodgers-84b630b5_phd-in-clinical-neurosciences-activity-7533483021648379906-LuUU",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7533464337538007040",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-12-01",
+  "poster_name": "Yisak seba wakalito",
+  "poster_type": "person",
+  "role": "PhD scholarship",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Medical Imaging",
+   "Machine Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Fully funded PhD scholarships in medicine and health, including medical imaging and machine learning. International applicants are welcome.",
+  "relevance": 50,
+  "relevance_reason": "Fully funded PhD with a medical imaging and ML match, but the country and timing are unknown.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/yisak-seba-wakalito-5425aa264_phdscholarship-medicalresearch-healthresearch-activity-7533464337538007040-uGPe",
+  "profile_url": "https://www.linkedin.com/in/yisak-seba-wakalito-5425aa264/",
+  "title": "Yisak seba wakalito posted this",
+  "snippet": "FULLY FUNDED PhD SCHOLARSHIPS IN MEDICINE & HEALTH | UNIVERSITY OF ... medical imaging, machine learning and related areas. International applicants are ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/yisak-seba-wakalito-5425aa264_phdscholarship-medicalresearch-healthresearch-activity-7533464337538007040-uGPe",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7531342864362950658",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-11-25",
+  "poster_name": "Lab Scholarships Korea",
+  "poster_type": "organization",
+  "role": "Graduate student",
+  "university": "Wonkwang University",
+  "lab": "Speech Processing Lab",
+  "country": "South Korea",
+  "research_areas": [
+   "Medical AI",
+   "Multimodal Learning",
+   "Trustworthy AI"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "The Speech Processing Lab at Wonkwang University is recruiting new graduate students. Topics include medical AI, digital biomarkers, multimodal AI and trustworthy AI.",
+  "relevance": 28,
+  "relevance_reason": "Medical AI and multimodal topics partly fit, but the lab is in Korea, funding is not stated, and the focus is speech.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/lab-scholarships-kr_speech-processing-lab-wonkwang-university-activity-7531342864362950658-fyJ2",
+  "profile_url": "https://www.linkedin.com/company/lab-scholarships-kr/",
+  "title": "Lab Scholarships Korea's Post - Wonkwang University",
+  "snippet": "Speech Processing Lab at Wonkwang University is looking for new graduate students ... Medical AI and Digital Biomarkers - Multimodal AI - Trustworthy and ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/lab-scholarships-kr_speech-processing-lab-wonkwang-university-activity-7531342864362950658-fyJ2",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7529082948109889536",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-11-19",
+  "poster_name": "Mohsin Ihsan",
+  "poster_type": "person",
+  "role": "Graduate student",
+  "university": "",
+  "lab": "CMS",
+  "country": "",
+  "research_areas": [
+   "Computer Vision",
+   "Medical Imaging AI",
+   "Deep Learning"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "A CMS program lists Master's and PhD programs with research areas including computer vision, generative AI and medical imaging AI.",
+  "relevance": 38,
+  "relevance_reason": "Topic fits and degrees match, but the country, funding and deadline are unclear.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/mohsin-ihsan-5221351b3_cms-activity-7529082948109889536-wWSb",
+  "profile_url": "https://www.linkedin.com/in/mohsin-ihsan-5221351b3/",
+  "title": "CMS | Mohsin Ihsan",
+  "snippet": "... Computer Vision and Image Processing Generative Al and Deep Learning Medical Imaging Al Energy Al and Intelligent Systems * Available Programs Master's, PhD ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/mohsin-ihsan-5221351b3_cms-activity-7529082948109889536-wWSb",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7530971050243760129",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-11-24",
+  "poster_name": "MAIA Master's",
+  "poster_type": "organization",
+  "role": "Master's student",
+  "university": "Erasmus Mundus consortium",
+  "lab": "MAIA Joint Master's",
+  "country": "Europe",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Medical AI"
+  ],
+  "degrees": [
+   "Master's"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "September 2027",
+  "summary": "Applications are open for the September 2027 intake of the Erasmus Mundus Joint Master's in Medical Artificial Intelligence and imaging.",
+  "relevance": 33,
+  "relevance_reason": "Excellent topic fit, but the program is in Europe, not a thesis-based North American MS, and funding is not stated.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/maia-master_maia-erasmusmundus-medicalimaging-activity-7530971050243760129-vgh8",
+  "profile_url": "https://www.linkedin.com/company/maia-master/",
+  "title": "MAIA Master's Post",
+  "snippet": "Applications are now open for the September 2027 intake of MAIA, the Erasmus Mundus Joint Master's Programme in Medical Artificial Intelligence and ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/maia-master_maia-erasmusmundus-medicalimaging-activity-7530971050243760129-vgh8",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7532295170873102336",
+  "first_seen": "2026-12-02T18:16:11+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
+  "post_date": "2026-11-28",
+  "poster_name": "Tim Leiner",
+  "poster_type": "person",
+  "role": "PhD student",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Deep Learning",
+   "Cardiac MRI"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Post says he is looking for 2 PhD students in deep learning, alongside RSNA 2026 cardiac MRI work. Location and funding are not stated.",
+  "relevance": 48,
+  "relevance_reason": "Good medical imaging deep learning match and PhD, but the country, funding and timing are unclear.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/timleiner_rsna2026-rsna26-rsna2026-activity-7532295170873102336-4HrL",
+  "profile_url": "https://www.linkedin.com/in/timleiner/",
+  "title": "Tim Leiner, MD PhD EBCR's Post",
+  "snippet": "... Deep learning-based temporal enhancement of accelerated cardiac cine MRI. ... Looking for 2 PhD students in Deep Learning. Tim Leiner, MD PhD EBCR 9y ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/timleiner_rsna2026-rsna26-rsna2026-activity-7532295170873102336-4HrL",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
   "id": "li:7527221594356858880",
   "first_seen": "2026-11-25T05:27:55+00:00",
   "last_seen": "2026-11-25T05:27:55+00:00",
@@ -2881,17 +3194,19 @@
  {
   "id": "li:7522669991578636288",
   "first_seen": "2026-11-04T03:02:00+00:00",
-  "last_seen": "2026-11-04T03:02:00+00:00",
+  "last_seen": "2026-12-02T18:16:11+00:00",
   "post_date": "2026-11-01",
   "poster_name": "Gul Naz",
   "poster_type": "person",
   "role": "PhD (list of funded positions)",
-  "university": "",
+  "university": "German Cancer Research Center (DKFZ)",
   "lab": "",
   "country": "Germany",
   "research_areas": [
    "Materials",
-   "X-ray Science"
+   "X-ray Science",
+   "Medical Image Analysis",
+   "Agentic AI"
   ],
   "degrees": [
    "PhD"
@@ -2901,7 +3216,7 @@
   "deadline_text": "",
   "start_term": "",
   "summary": "List of funded PhD opportunities in Germany for November 2026, including X-ray science and materials/molecular systems.",
-  "relevance": 15,
+  "relevance": 33,
   "relevance_reason": "Located in Germany (outside target countries) and focused on materials/X-ray science, so weak topic fit.",
   "inferred_fields": [],
   "source": "linkedin",
@@ -2912,6 +3227,10 @@
   "links": [
    {
     "url": "https://www.linkedin.com/posts/hellogerman-gul_funded-phd-opportunities-in-germany-november-activity-7522669991578636288-JC8W",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/hellogerman-gul_7-funded-ai-machine-learning-robotics-activity-7530159638059757569-z0UE",
     "source": "linkedin"
    }
   ]
