@@ -2465,5 +2465,133 @@
   "d": "2026-12-02",
   "s": "rejected",
   "why": "General program webpage for an MSPH Health Informatics degree; no funded opening, recruitment announcement, or deadline "
+ },
+ "li:7532468425034477569": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7531475692354580480": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7532870413740036096": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7532133687241461792": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7531297484401479681": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7534919533199896576": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7535393732141940736": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7536127712147529728": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7535081825401126914": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7533052759366049792": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "li:7531751399811080192": {
+  "d": "2026-12-09",
+  "s": "filtered"
+ },
+ "url:https://www.pct.edu/news/articles/2026/11/20/fall-recruitment-days-connect-students-with-job-opportunities": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "Undergraduate job recruitment event news, not a graduate opening"
+ },
+ "li:7533842611791437825": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7532071341047439361": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7532694343732879360": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "Postdoc-only position"
+ },
+ "li:7533352887666667520": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7531560336634847232": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7535361403805917184": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "RSNA post; the PhD recruitment line appears to be an old (9y) comment, not a current opening"
+ },
+ "li:7532323640088875008": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "Primarily a postdoc post; the PhD mention is a neurosurgery clinical project in Sweden"
+ },
+ "li:7533115040254832640": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7531428543340265473": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7534253715147530240": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7532342632631619584": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "Post reports applications already received for a filled/closed Swedish PhD position"
+ },
+ "li:7533969278736216064": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "li:7531619685784801280": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "url:https://x.com/HyperAI_News/status/2129775850061209738": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "url:https://x.com/RetrieveRerank/with_replies": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "Dataset announcement; the PhD recruiting mention refers to the December 2024 application pool, which is outdated."
+ },
+ "url:https://www.applykite.com/positions/fully-funded-phd-positions-in-medical-imaging-ai-electrical-computer-engineering-university-of-arizona-lc8qpp0tfe": {
+  "d": "2026-12-09",
+  "s": "accepted"
+ },
+ "url:https://shp.rutgers.edu/ms-health-informatics": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "General program page for a health informatics master's, with no funded opening or deadline."
+ },
+ "url:https://physics.osu.edu/graduate/prospective-students": {
+  "d": "2026-12-09",
+  "s": "rejected",
+  "why": "General prospective-student information page for a physics department, with no specific opening."
  }
 }

@@ -220,5 +220,17 @@
   "rejected": 3,
   "pending": 1,
   "errors": []
+ },
+ {
+  "at": "2026-12-09T07:42:58+00:00",
+  "collected": 128,
+  "already_seen": 99,
+  "new_candidates": 18,
+  "filtered_out": 11,
+  "sent_to_claude": 19,
+  "rejected": 8,
+  "accepted": 11,
+  "pending": 0,
+  "errors": []
  }
 ]

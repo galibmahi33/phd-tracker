@@ -1,5 +1,434 @@
 [
  {
+  "id": "li:7533842611791437825",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-12-02",
+  "poster_name": "Lennart Scheys",
+  "poster_type": "person",
+  "role": "PhD positions (15, MSCA Doctoral Network)",
+  "university": "",
+  "lab": "EDI-MSK MSCA DN",
+  "country": "",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Musculoskeletal Modelling",
+   "3D Movement Analysis"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "EDI-MSK MSCA Doctoral Network announces 15 fully funded PhD positions across 20 organisations in 10 countries. Topics include medical imaging, 3D movement analysis and personalised musculoskeletal modelling.",
+  "relevance": 30,
+  "relevance_reason": "Good imaging topic and fully funded PhD, but positions are in Europe (not USA/Canada), capping the score.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/lennart-scheys-6342834_15-phd-opportunities-at-edi-msk-msca-dn-activity-7533842611791437825-O9aN",
+  "profile_url": "https://www.linkedin.com/in/lennart-scheys-6342834/",
+  "title": "15 PhD opportunities at EDI-MSK MSCA DN | Lennart ...",
+  "snippet": "... medical imaging, 3D movement analysis and personalised musculoskeletal ... 15 fully funded PhD positions. 20 leading organisations. 10 countries. One ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/lennart-scheys-6342834_15-phd-opportunities-at-edi-msk-msca-dn-activity-7533842611791437825-O9aN",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7532071341047439361",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-11-27",
+  "poster_name": "DRIVE-Health",
+  "poster_type": "organization",
+  "role": "PhD students (2027 projects)",
+  "university": "King's College London",
+  "lab": "DRIVE-Health CDT",
+  "country": "UK",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Radiology AI"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "2027",
+  "summary": "DRIVE-Health launches its 2027 portfolio of fully funded PhD projects at King's College London. Projects include human-AI collaboration in radiology.",
+  "relevance": 35,
+  "relevance_reason": "Strong topic match and fully funded PhD, but located in the UK, capping the score.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/drive-health_phd-activity-7532071341047439361-mRoa",
+  "profile_url": "https://www.linkedin.com/company/drive-health/",
+  "title": "Fully Funded PhD Projects at King's College London ...",
+  "snippet": "Explore our 2027 PhD projects We're delighted to launch our latest portfolio of fully funded #PhD ... Radiology: how to facilitate human and AI collaboration?",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/drive-health_phd-activity-7532071341047439361-mRoa",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7533352887666667520",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-12-01",
+  "poster_name": "James Teo",
+  "poster_type": "person",
+  "role": "PhD applications 2027",
+  "university": "King's College London",
+  "lab": "DRIVE-Health CDT",
+  "country": "UK",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Medical Imaging AI"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "2027",
+  "summary": "DRIVE-Health PhD applications for 2027 are open to prospective students. Relates to medical imaging and AI for value-based healthcare.",
+  "relevance": 32,
+  "relevance_reason": "Strong medical imaging AI topic and PhD, but UK-based and funding not stated, capping the score.",
+  "inferred_fields": [
+   "university",
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/james-teo-12158313_drive-health-phd-applications-2027-are-open-activity-7533352887666667520-xK4f",
+  "profile_url": "https://www.linkedin.com/in/james-teo-12158313/",
+  "title": "James Teo's Post",
+  "snippet": "DRIVE-Health PhD applications 2027 are open for prospective students to ... Pictures from the Launch of the London Medical Imaging and AI for Value-based ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/james-teo-12158313_drive-health-phd-applications-2027-are-open-activity-7533352887666667520-xK4f",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7531560336634847232",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-11-26",
+  "poster_name": "PhDScanner",
+  "poster_type": "organization",
+  "role": "PhD position",
+  "university": "KU Leuven",
+  "lab": "ESAT Electrical Engineering",
+  "country": "Belgium",
+  "research_areas": [
+   "Multimodal Learning",
+   "Computational Pathology"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "PhD position on AI for multimodal colon pathology at KU Leuven ESAT in Belgium.",
+  "relevance": 28,
+  "relevance_reason": "Relevant multimodal medical AI PhD but in Belgium, capping the score, and funding not stated.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/phdscanner_ai-for-multimodal-colon-pathology-activity-7531560336634847232-souw",
+  "profile_url": "https://www.linkedin.com/company/phdscanner/",
+  "title": "PhDScanner's Post - AI for multimodal colon pathology",
+  "snippet": "PhD Position: AI for Multimodal Colon Pathology, KU Leuven Leuven, Belgium Department: Electrical Engineering (ESAT) Supervisor: Prof.",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/phdscanner_ai-for-multimodal-colon-pathology-activity-7531560336634847232-souw",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7533115040254832640",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-11-30",
+  "poster_name": "Dr. Debajyoti Bose",
+  "poster_type": "person",
+  "role": "PhD programme applications",
+  "university": "Woxsen University",
+  "lab": "",
+  "country": "India",
+  "research_areas": [],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "January 2027",
+  "summary": "Woxsen University announces applications open for its PhD programme, January 2027 intake.",
+  "relevance": 8,
+  "relevance_reason": "PhD but in India, no stated topic match or funding, and January 2027 intake.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/dr-debajyoti-bose-54350491_phdadmissions-doctoralresearch-highereducation-activity-7533115040254832640-GWXm",
+  "profile_url": "https://www.linkedin.com/in/dr-debajyoti-bose-54350491/",
+  "title": "Woxsen University PhD Programme Open for January ...",
+  "snippet": "At Woxsen University, we are pleased to announce that applications are now open for our Ph.D. programme – January 2027 intake. In an age defined by rapid ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/dr-debajyoti-bose-54350491_phdadmissions-doctoralresearch-highereducation-activity-7533115040254832640-GWXm",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7531428543340265473",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-11-25",
+  "poster_name": "Sharan Vaswani",
+  "poster_type": "person",
+  "role": "Graduate students (2)",
+  "university": "Simon Fraser University",
+  "lab": "",
+  "country": "Canada",
+  "research_areas": [
+   "Machine Learning"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "Fall 2027",
+  "summary": "Recruiting two graduate students for Fall 2027 at SFU Computing Science. Funding and specific topics are not given in the snippet.",
+  "relevance": 42,
+  "relevance_reason": "Canada, graduate degree and Fall 2027 fit, but general ML with no medical imaging focus and funding not stated.",
+  "inferred_fields": [
+   "country",
+   "degrees"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/sharan-vaswani-05b8ab35_graduate-student-openings-at-simon-fraser-activity-7531428543340265473-dSEd",
+  "profile_url": "https://www.linkedin.com/in/sharan-vaswani-05b8ab35/",
+  "title": "SFU Graduate Student Openings in Computing Science",
+  "snippet": "Graduate student openings at Simon Fraser University (SFU) – Fall 2027! I am looking to recruit two graduate students to join my research group at the SFU ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/sharan-vaswani-05b8ab35_graduate-student-openings-at-simon-fraser-activity-7531428543340265473-dSEd",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7534253715147530240",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-12-03",
+  "poster_name": "Bálint Hartmann",
+  "poster_type": "person",
+  "role": "PhD and Postdoctoral Researcher",
+  "university": "Budapest University of Technology and Economics (BME)",
+  "lab": "",
+  "country": "Hungary",
+  "research_areas": [],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "BME in Budapest is hiring a PhD student and a postdoc for a new project.",
+  "relevance": 10,
+  "relevance_reason": "PhD, but in Hungary with unclear topic and funding.",
+  "inferred_fields": [
+   "university"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/b%C3%A1lint-hartmann-08559625_hiring-phdposition-postdoc-activity-7534253715147530240-Tz52",
+  "profile_url": "https://www.linkedin.com/in/bálint-hartmann-08559625/",
+  "title": "Bálint Hartmann's Post",
+  "snippet": "We are hiring! PhD and Postdoctoral Researcher positions in Budapest, Hungary. BME ... (BME) is looking for two talented researchers to join our new project ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/b%C3%A1lint-hartmann-08559625_hiring-phdposition-postdoc-activity-7534253715147530240-Tz52",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7533969278736216064",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-12-02",
+  "poster_name": "Elisa Castagnola",
+  "poster_type": "person",
+  "role": "PhD position",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Neural Engineering",
+   "Advanced Materials"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Hiring a PhD student in Neural Engineering and Advanced Materials. Candidates with backgrounds in biomedical engineering, neural engineering, physics or related fields are sought.",
+  "relevance": 25,
+  "relevance_reason": "Biomedical engineering PhD opening, but the topic is neural engineering and materials rather than medical imaging AI, and the country and funding are not stated.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/elisa-castagnola-653b7889_phdposition-hiring-neuralengineering-activity-7533969278736216064-p2V7",
+  "profile_url": "https://www.linkedin.com/in/elisa-castagnola-653b7889/",
+  "title": "Elisa Castagnola's Post",
+  "snippet": "We're hiring! PhD Position in Neural Engineering and Advanced Materials A ... biomedical engineering, neural engineering, physics, or related ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/elisa-castagnola-653b7889_phdposition-hiring-neuralengineering-activity-7533969278736216064-p2V7",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7531619685784801280",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "2026-11-26",
+  "poster_name": "Christian Roest",
+  "poster_type": "person",
+  "role": "PhD position",
+  "university": "UMCG",
+  "lab": "",
+  "country": "Netherlands",
+  "research_areas": [
+   "Radiology AI",
+   "Medical Image Analysis",
+   "Prostate MRI"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "PhD position on safe deployment of semi-autonomous AI in radiology, with a focus on prostate MRI at UMCG.",
+  "relevance": 35,
+  "relevance_reason": "The topic is a strong match (radiology AI), but the position is in the Netherlands, outside the target countries, so the score is capped.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/christianroest_phd-position-safe-deployment-of-semi-autonomous-activity-7531619685784801280-JA4N",
+  "profile_url": "https://www.linkedin.com/in/christianroest/",
+  "title": "Christian Roest's Post - PhD position",
+  "snippet": "... AI #Radiology #ProstateMRI #UMCG · PhD position: Safe deployment of semi ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/christianroest_phd-position-safe-deployment-of-semi-autonomous-activity-7531619685784801280-JA4N",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "url:https://x.com/HyperAI_News/status/2129775850061209738",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "",
+  "poster_name": "Hyper.AI",
+  "poster_type": "organization",
+  "role": "PhD students (Computer Science)",
+  "university": "George Mason University",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Computer Science",
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "Fall",
+  "summary": "A post listing faculty recruiting multiple CS PhD students at George Mason for the fall, with one entry in medical imaging. It also mentions postdoc openings elsewhere.",
+  "relevance": 50,
+  "relevance_reason": "US PhD recruitment with a medical imaging entry, but it is an aggregated post with unclear funding, timing and lab details.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "x",
+  "post_url": "https://x.com/HyperAI_News/status/2129775850061209738",
+  "profile_url": "",
+  "title": "Hyper.AI",
+  "snippet": "I'm recruiting multiple PhD students in Computer Science at George Mason for the fall. ... (medical imaging) • Claudio Battiloro (Brown/Harvard): 2 postdocs ...",
+  "links": [
+   {
+    "url": "https://x.com/HyperAI_News/status/2129775850061209738",
+    "source": "x"
+   }
+  ]
+ },
+ {
+  "id": "url:https://www.applykite.com/positions/fully-funded-phd-positions-in-medical-imaging-ai-electrical-computer-engineering-university-of-arizona-lc8qpp0tfe",
+  "first_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-09T07:42:58+00:00",
+  "post_date": "",
+  "poster_name": "ApplyKite",
+  "poster_type": "organization",
+  "role": "PhD position",
+  "university": "University of Arizona",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Medical Imaging AI",
+   "Deep Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "1–2 fully funded PhD positions in Medical Imaging AI at the University of Arizona (Electrical & Computer Engineering / Computer Science).",
+  "relevance": 88,
+  "relevance_reason": "Fully funded US PhD in medical imaging AI is a direct topic match; deadline and start term are not stated.",
+  "inferred_fields": [],
+  "source": "web",
+  "post_url": "https://www.applykite.com/positions/fully-funded-phd-positions-in-medical-imaging-ai-electrical-computer-engineering-university-of-arizona-lc8qpp0tfe",
+  "profile_url": "",
+  "title": "Fully Funded PhD Positions in Medical Imaging AI",
+  "snippet": "PhD position in Computer Science at University of Arizona. 1–2 fully funded ... Fully Funded PhD Positions in Medical Imaging AI, Electrical & Computer ...",
+  "links": [
+   {
+    "url": "https://www.applykite.com/positions/fully-funded-phd-positions-in-medical-imaging-ai-electrical-computer-engineering-university-of-arizona-lc8qpp0tfe",
+    "source": "web"
+   }
+  ]
+ },
+ {
   "id": "li:7529476167314092032",
   "first_seen": "2026-12-02T18:16:11+00:00",
   "last_seen": "2026-12-02T18:16:11+00:00",
