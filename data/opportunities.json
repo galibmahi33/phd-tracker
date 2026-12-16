@@ -1,5 +1,484 @@
 [
  {
+  "id": "li:7537770856312197120",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-13",
+  "poster_name": "Apply Pilot",
+  "poster_type": "organization",
+  "role": "PhD Position",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Multimodal Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Post advertises a PhD position in multimodal medical imaging. Location, funding and deadline are not visible in the snippet.",
+  "relevance": 50,
+  "relevance_reason": "Topic matches multimodal medical imaging closely, but country, funding and timing are unknown.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/apply-pilotai_phd-position-in-multimodal-medical-imaging-activity-7537770856312197120-dlao",
+  "profile_url": "https://www.linkedin.com/company/apply-pilotai/",
+  "title": "Apply Pilot's Post",
+  "snippet": "PhD Position in Multimodal Medical Imaging and ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/apply-pilotai_phd-position-in-multimodal-medical-imaging-activity-7537770856312197120-dlao",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7534326895602094080",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-03",
+  "poster_name": "JAMA+ AI",
+  "poster_type": "organization",
+  "role": "PhD students (among postdocs and engineers)",
+  "university": "Harvard / MGH",
+  "lab": "MGH Harvard AIM",
+  "country": "USA",
+  "research_areas": [
+   "Medical AI",
+   "Deep Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Post on medical AI suggests PhD students, postdocs and deep learning engineers explore MGH Harvard AIM, which is recruiting. Specific positions and funding are not detailed.",
+  "relevance": 45,
+  "relevance_reason": "Medical AI in the USA fits, but the recruitment is vague with no funding or timing stated.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/jama-plus-ai_what-happens-when-medical-ai-meets-the-patient-activity-7534326895602094080-IkXI",
+  "profile_url": "https://www.linkedin.com/company/jama-plus-ai/",
+  "title": "What Happens When Medical AI Meets the Patient?",
+  "snippet": "... AI in #medicine is ... Postdocs, PhD students, and deep learning engineers drawn to this work may want to explore MGH Harvard AIM, which is recruiting ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/jama-plus-ai_what-happens-when-medical-ai-meets-the-patient-activity-7534326895602094080-IkXI",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7535239788598255617",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-06",
+  "poster_name": "Hassan Ahmed",
+  "poster_type": "person",
+  "role": "PhD student",
+  "university": "Johns Hopkins University",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Healthcare AI",
+   "Machine Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "Fall 2027",
+  "summary": "Recruiting PhD students for his research group starting Fall 2027 at Johns (Hopkins). Areas include healthcare AI, precision agriculture and remote sensing.",
+  "relevance": 55,
+  "relevance_reason": "USA PhD for Fall 2027 with healthcare AI among areas, but funding is unstated and the scope is broad.",
+  "inferred_fields": [
+   "university"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/hassanahmed1166_apply-drive-health-activity-7535239788598255617-0XvD",
+  "profile_url": "https://www.linkedin.com/in/hassanahmed1166/",
+  "title": "Apply - Drive Health | Hassan Ahmed",
+  "snippet": "... Healthcare AI Agriculture and Precision Agriculture Remote Sensing and ... I am recruiting PhD students to join my research group in Fall 2027 at Johns ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/hassanahmed1166_apply-drive-health-activity-7535239788598255617-0XvD",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/hassanahmed1166_phd-at-us-activity-7535239904319070208-FezB",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7534290001463926784",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-03",
+  "poster_name": "Asif Rauf Marwat",
+  "poster_type": "person",
+  "role": "Funded PhD studentships (2)",
+  "university": "University College London",
+  "lab": "Dept. of Medical Physics and Biomedical Engineering",
+  "country": "UK",
+  "research_areas": [
+   "Computer Vision",
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "UCL Medical Physics and Biomedical Engineering is recruiting for two funded PhD studentships including a computer vision and AI topic.",
+  "relevance": 32,
+  "relevance_reason": "Relevant topic and funded PhD, but the UK is outside the target countries.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/asifrauf433_computer-vision-and-artificial-intelligence-activity-7534290001463926784-d_cP",
+  "profile_url": "https://www.linkedin.com/in/asifrauf433/",
+  "title": "Asif Rauf Marwat's Post",
+  "snippet": "The UCL Department of Medical Physics and Biomedical Engineering is recruiting for two funded PhD studentship opportunities. Computer Vision and Artificial ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/asifrauf433_computer-vision-and-artificial-intelligence-activity-7534290001463926784-d_cP",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7534305470707249153",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-03",
+  "poster_name": "ML Scientist",
+  "poster_type": "organization",
+  "role": "PhD students",
+  "university": "Carnegie Mellon University",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Vision-Language Models",
+   "Machine Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "CMU is recruiting PhD students for interpretability and control of LLMs and physical AI, including structured vision-language models.",
+  "relevance": 30,
+  "relevance_reason": "USA PhD, but the topic is LLM/VLM interpretability rather than medical imaging, and funding is unstated.",
+  "inferred_fields": [
+   "university",
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/ml-scientist_machinelearning-ai-phd-activity-7534305470707249153-3dbm",
+  "profile_url": "https://www.linkedin.com/company/ml-scientist/",
+  "title": "ML Scientist - machinelearning #ai #phd #postdoc #jobs",
+  "snippet": "Mellon University is recruiting PhD students for interpretability and control of LLMs and physical AI. PhD in Structured Vision-Language Models",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/ml-scientist_machinelearning-ai-phd-activity-7534305470707249153-3dbm",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7534714430497062912",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-04",
+  "poster_name": "Akua Sekyiwaa Osei-Nkwantabisa",
+  "poster_type": "person",
+  "role": "PhD student",
+  "university": "Villanova University",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Medical Imaging",
+   "Biomechanics Modeling"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Seeking a motivated PhD student for a project involving advanced finite element modeling and medical imaging at Villanova University.",
+  "relevance": 48,
+  "relevance_reason": "USA PhD with a medical imaging component, but the focus is finite element modeling and funding is unstated.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/akua-sekyiwaa-osei-nkwantabisa_phd-opportunity-share-with-friends-activity-7534714430497062912-tMz-",
+  "profile_url": "https://www.linkedin.com/in/akua-sekyiwaa-osei-nkwantabisa/",
+  "title": "AKUA SEKYIWAA OSEI-NKWANTABISA's Post",
+  "snippet": "I am seeking a motivated Ph.D. student to join my lab at Villanova University. The project involves advanced finite element modeling, medical imaging, ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/akua-sekyiwaa-osei-nkwantabisa_phd-opportunity-share-with-friends-activity-7534714430497062912-tMz-",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7535173216789549056",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-06",
+  "poster_name": "Xianqi Li",
+  "poster_type": "person",
+  "role": "Graduate Research Assistant",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Medical Imaging",
+   "AI for Cancer",
+   "Brain Health"
+  ],
+  "degrees": [
+   "RA",
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Graduate research assistant positions in AI plus brain and cognitive health, cancer research and medical imaging. Location and funding are not given in the snippet.",
+  "relevance": 50,
+  "relevance_reason": "AI plus medical imaging graduate RA roles fit well, but country, funding and timing are unclear.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/xianqi-li-6470ba58_thank-you-all-for-your-responses-and-interest-activity-7535173216789549056-i8w2",
+  "profile_url": "https://www.linkedin.com/in/xianqi-li-6470ba58/",
+  "title": "Graduate Research Assistant Positions and Career Advice",
+  "snippet": "Research Areas (1) AI + Brain and Cognitive Health (2) AI + Cancer Research (3) AI + Medical Imaging ... Biomedical Engineering and Science. 7mo. Our review ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/xianqi-li-6470ba58_thank-you-all-for-your-responses-and-interest-activity-7535173216789549056-i8w2",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7535641043413692416",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-07",
+  "poster_name": "Dimitrios Doudesis",
+  "poster_type": "person",
+  "role": "PhD student position",
+  "university": "UCL",
+  "lab": "UCL Centre (AI and precision medicine)",
+  "country": "UK",
+  "research_areas": [
+   "Medical AI",
+   "Precision Medicine",
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "September 2027",
+  "summary": "Fully funded PhD in AI and precision medicine at UCL, September 2027 intake. Open to informal discussion on topics including AI agents or medical imaging.",
+  "relevance": 35,
+  "relevance_reason": "Good topic and fully funded PhD, but located in the UK so the score is capped.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/dimitrios-doudesis-phd_development-and-validation-of-an-ai-decision-support-activity-7535641043413692416-INUr",
+  "profile_url": "https://www.linkedin.com/in/dimitrios-doudesis-phd/",
+  "title": "Fully Funded PhD in AI and Precision Medicine at ...",
+  "snippet": "Applications are now open for the September 2027 intake at the UCL Centre ... AI agents or medical imaging, I'd welcome an informal discussion.",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/dimitrios-doudesis-phd_development-and-validation-of-an-ai-decision-support-activity-7535641043413692416-INUr",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7537566409174716416",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-12",
+  "poster_name": "Samuel Chukwuebuka Collins",
+  "poster_type": "person",
+  "role": "MASc and PhD positions",
+  "university": "",
+  "lab": "",
+  "country": "Canada",
+  "research_areas": [
+   "Biomedical Engineering",
+   "Biomedical Science",
+   "Medical Research"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Funded MASc and PhD opportunities with published minimum funding of CAD $35,500/year for two years (MASc) and CAD $37,500/year for four years (PhD). Research areas include biomedical fields.",
+  "relevance": 55,
+  "relevance_reason": "Canadian funded MASc/PhD with biomedical areas, but university, specific topic and deadline unclear.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/samuel-chukwuebuka-collins-712611338_funded-masc-and-phd-opportunities-at-the-activity-7537566409174716416-CE2O",
+  "profile_url": "https://www.linkedin.com/in/samuel-chukwuebuka-collins-712611338/",
+  "title": "Samuel Chukwuebuka Collins' Post",
+  "snippet": "The published minimum funding is: - MASc: CAD $35,500 annually for two years. - PhD: CAD $37,500 annually for four years. Research areas include Biomedical, ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/samuel-chukwuebuka-collins-712611338_funded-masc-and-phd-opportunities-at-the-activity-7537566409174716416-CE2O",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/samuel-chukwuebuka-collins-712611338_funded-msc-and-phd-opportunities-in-medical-activity-7536451723134119937-ttMr",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7534662877819895808",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-04",
+  "poster_name": "Yalem Meswaet (PhD)",
+  "poster_type": "person",
+  "role": "MSc and PhD opportunities (aggregated list)",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Biomedical Science"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Roundup of verified MSc and fully funded PhD opportunities in biomedical research. Location and details not given in snippet.",
+  "relevance": 25,
+  "relevance_reason": "Biomedical focus with funded PhD, but country, topic and AI/imaging fit are unknown.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/yalem-meswaet-phd-6b0839110_verifiedopportunities-biomedicalscience-activity-7534662877819895808-jLy2",
+  "profile_url": "https://www.linkedin.com/in/yalem-meswaet-phd-6b0839110/",
+  "title": "Yalem Meswaet (PhD)'s Post",
+  "snippet": "Verified MSc & Fully Funded PhD Opportunities This week, I'm excited to ... biomedical research!",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/yalem-meswaet-phd-6b0839110_verifiedopportunities-biomedicalscience-activity-7534662877819895808-jLy2",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7534876726666088448",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "2026-12-05",
+  "poster_name": "",
+  "poster_type": "unknown",
+  "role": "Funded PhD positions in Biomedical Engineering",
+  "university": "New York University / Villanova / University of Aberdeen",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Biomedical Engineering"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Six funded PhD positions in Biomedical Engineering led by NYU, Villanova and Aberdeen, spanning the US and UK.",
+  "relevance": 50,
+  "relevance_reason": "Funded BME PhDs partly in the USA, but topic is unspecified and funding/deadline details are missing.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/bny-k-37a671262_biomedicalengineering-phdpositions-fundedphd-activity-7534876726666088448-BWsB",
+  "profile_url": "https://www.linkedin.com/in/bny-k-37a671262/",
+  "title": "NYU Villanova Aberdeen PhD Biomedical Engineering ...",
+  "snippet": "New York University, Villanova and the University of Aberdeen lead six funded PhD positions in Biomedical Engineering. Roles span the US and UK.",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/bny-k-37a671262_biomedicalengineering-phdpositions-fundedphd-activity-7534876726666088448-BWsB",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "url:https://x.com/WalnutJobs/status/2130831119809749363",
+  "first_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
+  "post_date": "",
+  "poster_name": "WalnutJobs",
+  "poster_type": "organization",
+  "role": "Hiring roundup (PhD students and postdocs)",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Medical Imaging AI",
+   "Machine Learning"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Roundup of 52 teams hiring at NeurIPS 2026, including postdocs in medical imaging AI at Case Western and PhD students at University of Basel. The only listed PhD opening in the snippet is in Switzerland.",
+  "relevance": 25,
+  "relevance_reason": "Aggregator with mostly postdoc or non-target-country roles; the medical imaging post is postdoc-only.",
+  "inferred_fields": [],
+  "source": "x",
+  "post_url": "https://x.com/WalnutJobs/status/2130831119809749363",
+  "profile_url": "",
+  "title": "52 Teams are Hiring at NeurIPS 2026",
+  "snippet": "@ShuoLi49764724 is hiring postdocs in medical imaging AI for Case Western Reserve ... @ilijabogunovic is hiring PhD students & postdocs for University of Basel ( ...",
+  "links": [
+   {
+    "url": "https://x.com/WalnutJobs/status/2130831119809749363",
+    "source": "x"
+   }
+  ]
+ },
+ {
   "id": "li:7533842611791437825",
   "first_seen": "2026-12-09T07:42:58+00:00",
   "last_seen": "2026-12-09T07:42:58+00:00",
@@ -392,7 +871,7 @@
  {
   "id": "url:https://www.applykite.com/positions/fully-funded-phd-positions-in-medical-imaging-ai-electrical-computer-engineering-university-of-arizona-lc8qpp0tfe",
   "first_seen": "2026-12-09T07:42:58+00:00",
-  "last_seen": "2026-12-09T07:42:58+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
   "post_date": "",
   "poster_name": "ApplyKite",
   "poster_type": "organization",
@@ -403,7 +882,9 @@
   "research_areas": [
    "Medical Image Analysis",
    "Medical Imaging AI",
-   "Deep Learning"
+   "Deep Learning",
+   "Medical Imaging",
+   "Biomedical Engineering"
   ],
   "degrees": [
    "PhD"
@@ -424,6 +905,10 @@
   "links": [
    {
     "url": "https://www.applykite.com/positions/fully-funded-phd-positions-in-medical-imaging-ai-electrical-computer-engineering-university-of-arizona-lc8qpp0tfe",
+    "source": "web"
+   },
+   {
+    "url": "https://www.applykite.com/search/positions/phd/united-states/medical-imaging",
     "source": "web"
    }
   ]
@@ -2242,19 +2727,20 @@
  {
   "id": "li:7524109470210342912",
   "first_seen": "2026-11-11T02:50:23+00:00",
-  "last_seen": "2026-11-18T04:27:40+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
   "post_date": "2026-11-05",
   "poster_name": "Christiana Banja",
   "poster_type": "person",
   "role": "PhD candidate",
-  "university": "",
+  "university": "Eindhoven University of Technology (TU/e)",
   "lab": "",
-  "country": "",
+  "country": "Netherlands",
   "research_areas": [
    "Medical Imaging",
    "Biomedical Engineering",
    "Biomedical Research",
-   "Pharmaceutical Research"
+   "Pharmaceutical Research",
+   "Medical Image Analysis"
   ],
   "degrees": [
    "PhD"
@@ -2264,7 +2750,7 @@
   "deadline_text": "",
   "start_term": "",
   "summary": "PhD position on AI-driven handheld imaging in medical imaging, biomedical engineering and military healthcare. Salary €3217–€4077 gross monthly.",
-  "relevance": 30,
+  "relevance": 33,
   "relevance_reason": "Good topic match and funded PhD, but salary in euros suggests Europe (outside target countries), capping the score.",
   "inferred_fields": [],
   "source": "linkedin",
@@ -2279,6 +2765,10 @@
    },
    {
     "url": "https://www.linkedin.com/posts/christiana-banja-b09484144_phdpositions-fullyfundedphd-msca-activity-7526363266001043457-94V-",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/christiana-banja-b09484144_fullyfundedphd-netherlandsphd-tue-activity-7535291579482198017-RQ2o",
     "source": "linkedin"
    }
   ]
@@ -3504,7 +3994,7 @@
  {
   "id": "li:7521628362071580672",
   "first_seen": "2026-11-04T03:02:00+00:00",
-  "last_seen": "2026-11-11T02:50:23+00:00",
+  "last_seen": "2026-12-16T10:13:02+00:00",
   "post_date": "2026-10-29",
   "poster_name": "Lamini Nurudeen",
   "poster_type": "person",
@@ -3514,12 +4004,14 @@
   "country": "USA",
   "research_areas": [
    "Auditory Research",
-   "Biomedical Engineering"
+   "Biomedical Engineering",
+   "Medical Image Analysis",
+   "Medical Imaging"
   ],
   "degrees": [
    "PhD"
   ],
-  "funding": "Not stated",
+  "funding": "Funded",
   "deadline": "",
   "deadline_text": "",
   "start_term": "Fall 2027",
@@ -3539,6 +4031,10 @@
    },
    {
     "url": "https://www.linkedin.com/posts/lamini-nurudeen-644024325_phd-in-the-us-activity-7524489228530081792-c4gK",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/lamini-nurudeen-644024325_apply-now-epsrc-cdt-in-smart-medical-imaging-activity-7537963854971015168-IqKK",
     "source": "linkedin"
    }
   ]

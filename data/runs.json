@@ -232,5 +232,18 @@
   "accepted": 11,
   "pending": 0,
   "errors": []
+ },
+ {
+  "at": "2026-12-16T10:13:02+00:00",
+  "collected": 136,
+  "new_candidates": 22,
+  "already_seen": 104,
+  "filtered_out": 10,
+  "sent_to_claude": 22,
+  "accepted": 12,
+  "merged": 5,
+  "rejected": 5,
+  "pending": 0,
+  "errors": []
  }
 ]
