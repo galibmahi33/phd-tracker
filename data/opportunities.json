@@ -1,5 +1,569 @@
 [
  {
+  "id": "li:7538893281359998976",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-16",
+  "poster_name": "phdscanner",
+  "poster_type": "organization",
+  "role": "PhD Position in Medical Imaging with a Focus on Cancer",
+  "university": "Uppsala University",
+  "lab": "",
+  "country": "Sweden",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Image Registration",
+   "3D Visualisation",
+   "Cancer Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "PhD position at Uppsala University in medical imaging with a focus on cancer. Medical image processing, registration or 3D visualisation experience is meritorious.",
+  "relevance": 35,
+  "relevance_reason": "Strong medical imaging match, but it is in Sweden, outside the target countries, so the score is capped.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/phdscanner_phd-position-in-medical-imaging-with-a-focus-activity-7538893281359998976-oZCC",
+  "profile_url": "https://www.linkedin.com/company/phdscanner/",
+  "title": "PhD Position in Medical Imaging with a Focus on Cancer",
+  "snippet": "PhD Position in Medical Imaging with a Focus on Cancer — Uppsala University ... medical image processing, registration or 3D visualisation (meritorious) ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/phdscanner_phd-position-in-medical-imaging-with-a-focus-activity-7538893281359998976-oZCC",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://x.com/PhdScanner/status/2133127705260609558",
+    "source": "x"
+   }
+  ]
+ },
+ {
+  "id": "li:7537212514170851328",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-11",
+  "poster_name": "phdscanner",
+  "poster_type": "organization",
+  "role": "PhD Position in Radiotherapy Physics",
+  "university": "NKI Amsterdam",
+  "lab": "",
+  "country": "Netherlands",
+  "research_areas": [
+   "Radiotherapy Physics",
+   "Medical Image Analysis",
+   "MRI"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "PhD position in radiotherapy physics at NKI Amsterdam. The post mentions medical image analysis and programming experience including AI.",
+  "relevance": 32,
+  "relevance_reason": "Related medical image analysis work, but it is in the Netherlands, outside the target countries.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/phdscanner_phd-student-hypo-flame-30-activity-7537212514170851328-ZyEp",
+  "profile_url": "https://www.linkedin.com/company/phdscanner/",
+  "title": "PhD Position in Radiotherapy Physics at NKI Amsterdam",
+  "snippet": "... medical image analysis • Programming experience, including AI ... Medical Imaging, MRI Physics & Cardiac Healthcare Qualification: Master's ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/phdscanner_phd-student-hypo-flame-30-activity-7537212514170851328-ZyEp",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7539370399227076609",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-17",
+  "poster_name": "Global South Opportunities",
+  "poster_type": "organization",
+  "role": "PhD Scholarships, Doctoral Programme in Multiscale Medical Imaging",
+  "university": "King's College London",
+  "lab": "",
+  "country": "UK",
+  "research_areas": [
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "2027",
+  "summary": "Applications are open for fully funded 3.5-year PhD scholarships in Multiscale Medical Imaging at King's College London for 2027. International students are eligible.",
+  "relevance": 35,
+  "relevance_reason": "Fully funded medical imaging PhD for 2027, but the UK is outside the target countries, so the score is capped.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/global-south-opportunities_kings-college-london-fully-funded-phd-scholarships-activity-7539370399227076609-EgdX",
+  "profile_url": "https://www.linkedin.com/company/global-south-opportunities/",
+  "title": "International Students Eligible | Global South Opportunities",
+  "snippet": "KING'S COLLEGE LONDON FULLY FUNDED PhD SCHOLARSHIPS 2027 – UK Applications are open for the 3.5-year Doctoral Programme in Multiscale Medical Imaging at ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/global-south-opportunities_kings-college-london-fully-funded-phd-scholarships-activity-7539370399227076609-EgdX",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7539377133228511232",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-17",
+  "poster_name": "opportunitylab-global",
+  "poster_type": "organization",
+  "role": "Multiscale Medical Imaging PhD Studentships",
+  "university": "King's College London",
+  "lab": "",
+  "country": "UK",
+  "research_areas": [
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "2027",
+  "summary": "Fully funded 3.5-year PhD studentships in Multiscale Medical Imaging at King's College London for 2027. Fees are covered for international students, with a £23805 amount mentioned.",
+  "relevance": 35,
+  "relevance_reason": "Fully funded medical imaging PhD, but the UK is outside the target countries, so the score is capped.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/opportunitylab-global_kings-college-london-multiscale-medical-activity-7539377133228511232-0IPJ",
+  "profile_url": "https://www.linkedin.com/company/opportunitylab-global/",
+  "title": "King's College London Multiscale Medical Imaging PhD ...",
+  "snippet": "King's College London Multiscale Medical Imaging PhD Studentships 2027: Fully Funded 3.5-Year PhDs With Fees Covered for International Students and a £23805 ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/opportunitylab-global_kings-college-london-multiscale-medical-activity-7539377133228511232-0IPJ",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7537086231541874688",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-11",
+  "poster_name": "Andrew King",
+  "poster_type": "person",
+  "role": "PhD position, EPSRC Doctoral Landscape Award in Multiscale Medical Imaging",
+  "university": "King's College London",
+  "lab": "School of Biomedical Engineering",
+  "country": "UK",
+  "research_areas": [
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "A funded PhD position is available through the EPSRC Doctoral Landscape Award in Multiscale Medical Imaging, in the School of Biomedical Engineering.",
+  "relevance": 35,
+  "relevance_reason": "Good medical imaging fit, but the UK is outside the target countries, so the score is capped.",
+  "inferred_fields": [
+   "university",
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/andrew-king-6ab3a949_apply-now-epsrc-cdt-in-smart-medical-imaging-activity-7537086231541874688-6EtR",
+  "profile_url": "https://www.linkedin.com/in/andrew-king-6ab3a949/",
+  "title": "Andrew King's Post - EPSRC CDT in Smart Medical Imaging",
+  "snippet": "We have a funded #PhD position available through the EPSRC Doctoral Landscape Award in Multiscale Medical Imaging, in the School of Biomedical Engineering ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/andrew-king-6ab3a949_apply-now-epsrc-cdt-in-smart-medical-imaging-activity-7537086231541874688-6EtR",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7538430715470819328",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-15",
+  "poster_name": "ml-scientist",
+  "poster_type": "organization",
+  "role": "PhD and postdoc positions (LLM knowledge bases; Clinical AI for Intensive Care)",
+  "university": "TU Dresden; LMU Munich",
+  "lab": "",
+  "country": "Germany",
+  "research_areas": [
+   "LLM Agents",
+   "Clinical AI"
+  ],
+  "degrees": [
+   "PhD",
+   "Postdoc"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "A list of openings including PhD and postdoc positions on personalized knowledge bases for LLM agents at TU Dresden. It also lists a PhD in Clinical AI for Intensive Care at LMU Munich.",
+  "relevance": 24,
+  "relevance_reason": "Mostly LLM-focused with some clinical AI, and located in Germany, outside the target countries.",
+  "inferred_fields": [],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/ml-scientist_phd-postdoc-llmagents-activity-7538430715470819328-QHsZ",
+  "profile_url": "https://www.linkedin.com/company/ml-scientist/",
+  "title": "PhD Postdoc LLM Knowledge Bases TU Dresden Germany",
+  "snippet": "... recruiting PhD students and postdocs for personalized knowledge bases for LLM agents in Germany ... PhD in Clinical AI for Intensive Care, LMU Munich ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/ml-scientist_phd-postdoc-llmagents-activity-7538430715470819328-QHsZ",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7538974980148215809",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-16",
+  "poster_name": "",
+  "poster_type": "person",
+  "role": "PhD Research Assistantship in Finite Element Modeling",
+  "university": "Villanova University",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Finite Element Modeling",
+   "Biomechanics",
+   "Medical Imaging"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "The poster is seeking a PhD student to join their lab at Villanova University. The project involves advanced finite element modeling and medical imaging.",
+  "relevance": 55,
+  "relevance_reason": "A US PhD assistantship involving medical imaging, but the core topic is finite element biomechanics rather than medical AI.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/raylinkd_finiteelementmodeling-biomechanics-medicalimaging-activity-7538974980148215809-_csv",
+  "profile_url": "https://www.linkedin.com/in/raylinkd/",
+  "title": "PhD Research Assistantship in Finite Element Modeling at ...",
+  "snippet": "I am seeking a motivated Ph.D. student to join my lab at Villanova University. The project involves advanced finite element modeling, medical imaging, and ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/raylinkd_finiteelementmodeling-biomechanics-medicalimaging-activity-7538974980148215809-_csv",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7538851448504336384",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-16",
+  "poster_name": "Konstantinos Kontras",
+  "poster_type": "person",
+  "role": "PhD position in multimodal AI",
+  "university": "Vrije Universiteit Brussel",
+  "lab": "imec",
+  "country": "Belgium",
+  "research_areas": [
+   "Multimodal Learning",
+   "Representation Learning",
+   "Computational Pathology"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "A PhD position is open at imec and Vrije Universiteit Brussel. Topics include multimodal perception, representation learning, active sensing and AI, with the title referring to colon pathology.",
+  "relevance": 35,
+  "relevance_reason": "Strong multimodal medical AI match, but Belgium is outside the target countries, so the score is capped.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/konstantinos-kontras-771855152_ai-for-multimodal-colon-pathology-activity-7538851448504336384-dyyA",
+  "profile_url": "https://www.linkedin.com/in/konstantinos-kontras-771855152/",
+  "title": "AI for multimodal colon pathology | Konstantinos Kontras",
+  "snippet": "PhD position open at imec & Vrije Universiteit Brussel! Interested in multimodal perception, representation learning, active sensing, and AI under ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/konstantinos-kontras-771855152_ai-for-multimodal-colon-pathology-activity-7538851448504336384-dyyA",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7538634745304305664",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-15",
+  "poster_name": "Vanja Mišković",
+  "poster_type": "person",
+  "role": "PhD position",
+  "university": "",
+  "lab": "",
+  "country": "Italy",
+  "research_areas": [
+   "Multimodal Learning",
+   "Medical Image Analysis",
+   "Explainable AI"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "Open PhD position in the poster's lab covering multimodal data integration and machine learning, medical image analysis and explainable methods.",
+  "relevance": 35,
+  "relevance_reason": "Strong topic match in multimodal medical imaging, but capped because the position appears to be in Italy, outside the target countries.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/vanja-mi%C5%A1kovi%C4%87-017a00110_phd-bando-activity-7538634745304305664-jNyj",
+  "profile_url": "https://www.linkedin.com/in/vanja-mišković-017a00110/",
+  "title": "Vanja Mišković's Post - PhD Bando",
+  "snippet": "Open PhD position in our lab ... Multimodal data integration and machine learning ▪️ Medical image analysis ▪️ Explainable and ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/vanja-mi%C5%A1kovi%C4%87-017a00110_phd-bando-activity-7538634745304305664-jNyj",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7537826048307159040",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-13",
+  "poster_name": "",
+  "poster_type": "person",
+  "role": "Fully funded PhD position in Agricultural Robotics",
+  "university": "Johns Hopkins University",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Agricultural Robotics"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "Fall 2027",
+  "summary": "An incoming Assistant Professor at Johns Hopkins University is recruiting PhD students for Fall 2027. The title describes a fully funded position in agricultural robotics.",
+  "relevance": 55,
+  "relevance_reason": "Fully funded US PhD with Fall 2027 intake, but non-medical robotics is a weak topic fit.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/hassanahmed1166_fully-funded-phd-position-in-agricultural-activity-7537826048307159040-GJM0",
+  "profile_url": "https://www.linkedin.com/in/hassanahmed1166/",
+  "title": "Fully Funded PhD Position in Agricultural Robotics (Fall ...",
+  "snippet": "I am recruiting PhD students to join my research group in Fall 2027 at Johns Hopkins University, where I will be starting as an Assistant Professor in the ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/hassanahmed1166_fully-funded-phd-position-in-agricultural-activity-7537826048307159040-GJM0",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7538241461289439232",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-14",
+  "poster_name": "Derrick Osei",
+  "poster_type": "person",
+  "role": "Fully funded Master's scholarships",
+  "university": "KAUST",
+  "lab": "",
+  "country": "Saudi Arabia",
+  "research_areas": [
+   "Biomedical Research",
+   "Medical Innovation"
+  ],
+  "degrees": [
+   "Master's"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "The post advertises fully funded Master's scholarships and describes a two-year programme in biomedical research, medical innovation and entrepreneurship.",
+  "relevance": 30,
+  "relevance_reason": "Funded Master's with only a broad biomedical link, located in Saudi Arabia, outside the target countries.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/derrick-osei-797846290_applying-to-kaust-king-abdullah-university-activity-7538241461289439232-sWx_",
+  "profile_url": "https://www.linkedin.com/in/derrick-osei-797846290/",
+  "title": "KAUST Fully Funded Scholarships for Graduate Students",
+  "snippet": "This two-year master's programme focuses on biomedical research, medical innovation and entrepreneurship. ... Fully funded master's scholarships for ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/derrick-osei-797846290_applying-to-kaust-king-abdullah-university-activity-7538241461289439232-sWx_",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7539758985382473728",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-18",
+  "poster_name": "Lamini Nurudeen",
+  "poster_type": "person",
+  "role": "PhD student in Biomedical Engineering (NIH T32)",
+  "university": "Michigan Technological University",
+  "lab": "",
+  "country": "USA",
+  "research_areas": [
+   "Biomedical Engineering"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Fully funded",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "Fall 2027",
+  "summary": "A PhD student is being recruited in Biomedical Engineering at Michigan Technological University for Fall 2027. The position is fully funded through an NIH T32.",
+  "relevance": 40,
+  "relevance_reason": "Funded Fall 2027 US PhD with no stated AI or imaging topic, and NIH T32 support is normally limited to US citizens or permanent residents, so an international applicant is likely ineligible.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/lamini-nurudeen-644024325_phd-opportunity-activity-7539758985382473728-AhCw",
+  "profile_url": "https://www.linkedin.com/in/lamini-nurudeen-644024325/",
+  "title": "Lamini NURUDEEN - PhD Opportunity",
+  "snippet": "... Biomedical Engineering at Michigan Technological University, is recruiting a PhD student for Fall 2027. The position is fully funded through our NIH T32 ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/lamini-nurudeen-644024325_phd-opportunity-activity-7539758985382473728-AhCw",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "li:7538212867112849408",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "2026-12-14",
+  "poster_name": "Vinh Hoang",
+  "poster_type": "person",
+  "role": "PhD position in AI Methods for Advanced X-ray Imaging",
+  "university": "Karlsruhe Institute of Technology (KIT)",
+  "lab": "Scientific Computing Center",
+  "country": "Germany",
+  "research_areas": [
+   "X-ray Imaging",
+   "Generative AI",
+   "Scientific Computing"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "PhD position on AI methods for advanced X-ray imaging at KIT's Scientific Computing Center with Sebastian Krumscheid.",
+  "relevance": 35,
+  "relevance_reason": "Relevant AI and X-ray imaging topic, but capped because the position is in Germany.",
+  "inferred_fields": [
+   "country"
+  ],
+  "source": "linkedin",
+  "post_url": "https://www.linkedin.com/posts/vinhtrhoang_hiring-phd-postdoc-activity-7538212867112849408-MngT",
+  "profile_url": "https://www.linkedin.com/in/vinhtrhoang/",
+  "title": "Vinh Hoang's Post",
+  "snippet": "https://lnkd.in/eM8i4xsH PhD position – AI Methods for Advanced X-ray Imaging, Scientific Computing Center, KIT, with Sebastian Krumscheid. Generative ...",
+  "links": [
+   {
+    "url": "https://www.linkedin.com/posts/vinhtrhoang_hiring-phd-postdoc-activity-7538212867112849408-MngT",
+    "source": "linkedin"
+   }
+  ]
+ },
+ {
+  "id": "url:https://x.com/MazAbulnaga/reposts",
+  "first_seen": "2026-12-23T03:21:40+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
+  "post_date": "",
+  "poster_name": "Mazdak Abulnaga",
+  "poster_type": "person",
+  "role": "PhD students (next recruiting cycle)",
+  "university": "",
+  "lab": "",
+  "country": "",
+  "research_areas": [
+   "Medical Image Analysis",
+   "Segmentation",
+   "Domain Generalization",
+   "Uncertainty Estimation"
+  ],
+  "degrees": [
+   "PhD"
+  ],
+  "funding": "Not stated",
+  "deadline": "",
+  "deadline_text": "",
+  "start_term": "",
+  "summary": "A post on Mazdak Abulnaga's reposts page says PhD students will be recruited in the next cycle, with mention of medical image segmentation that generalizes to new tasks and captures uncertainty. The snippet does not show whether the recruiting text is his own or a repost.",
+  "relevance": 68,
+  "relevance_reason": "Excellent medical imaging and generalization match for a PhD, but the recruiter, country, funding and intake are unconfirmed.",
+  "inferred_fields": [],
+  "source": "x",
+  "post_url": "https://x.com/MazAbulnaga/reposts",
+  "profile_url": "",
+  "title": "Reposts by Mazdak Abulnaga (@MazAbulnaga) / ...",
+  "snippet": "I'll be recruiting PhD students in the next cycle! Image. View ... medical image segmentation, to both generalize to new tasks and capture uncertainty.",
+  "links": [
+   {
+    "url": "https://x.com/MazAbulnaga/reposts",
+    "source": "x"
+   }
+  ]
+ },
+ {
   "id": "li:7537770856312197120",
   "first_seen": "2026-12-16T10:13:02+00:00",
   "last_seen": "2026-12-16T10:13:02+00:00",
@@ -3994,7 +4558,7 @@
  {
   "id": "li:7521628362071580672",
   "first_seen": "2026-11-04T03:02:00+00:00",
-  "last_seen": "2026-12-16T10:13:02+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
   "post_date": "2026-10-29",
   "poster_name": "Lamini Nurudeen",
   "poster_type": "person",
@@ -4006,7 +4570,8 @@
    "Auditory Research",
    "Biomedical Engineering",
    "Medical Image Analysis",
-   "Medical Imaging"
+   "Medical Imaging",
+   "Fluid Dynamics"
   ],
   "degrees": [
    "PhD"
@@ -4035,6 +4600,10 @@
    },
    {
     "url": "https://www.linkedin.com/posts/lamini-nurudeen-644024325_apply-now-epsrc-cdt-in-smart-medical-imaging-activity-7537963854971015168-IqKK",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/lamini-nurudeen-644024325_copied-activity-7536876947986100224-kr3U",
     "source": "linkedin"
    }
   ]
@@ -4080,18 +4649,20 @@
  {
   "id": "li:7519044274349453312",
   "first_seen": "2026-11-04T03:02:00+00:00",
-  "last_seen": "2026-11-04T03:02:00+00:00",
+  "last_seen": "2026-12-23T03:21:40+00:00",
   "post_date": "2026-10-22",
   "poster_name": "UCL Medical Physics & Biomedical Engineering",
   "poster_type": "organization",
   "role": "PhD student",
   "university": "University College London",
-  "lab": "",
+  "lab": "Department of Medical Physics and Biomedical Engineering",
   "country": "UK",
   "research_areas": [
    "Medical Image Analysis",
    "Ophthalmic Imaging",
-   "Digital Health"
+   "Digital Health",
+   "Computer Vision",
+   "Artificial Intelligence"
   ],
   "degrees": [
    "PhD"
@@ -4101,7 +4672,7 @@
   "deadline_text": "",
   "start_term": "October 2026",
   "summary": "Two fully funded EPSRC PhD positions in AI and eye imaging at UCL, starting Oct 2026.",
-  "relevance": 25,
+  "relevance": 35,
   "relevance_reason": "Strong topic match (AI and eye imaging) and fully funded, but UK and the Oct 2026 start has already passed.",
   "inferred_fields": [],
   "source": "linkedin",
@@ -4112,6 +4683,10 @@
   "links": [
    {
     "url": "https://www.linkedin.com/posts/ucl-medical-physics-biomedical-engineering_digital-health-technologies-phd-epsrc-funded-activity-7519044274349453312-h0a4",
+    "source": "linkedin"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ucl-medical-physics-biomedical-engineering_new-phd-studentship-vacancies-the-ucl-activity-7539260482948399104-IGoN",
     "source": "linkedin"
    }
   ]
