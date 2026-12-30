@@ -258,5 +258,17 @@
   "rejected": 3,
   "pending": 0,
   "errors": []
+ },
+ {
+  "at": "2026-12-30T03:32:40+00:00",
+  "collected": 135,
+  "already_seen": 41,
+  "new_candidates": 59,
+  "filtered_out": 35,
+  "claude_errors": 1,
+  "pending": 59,
+  "errors": [
+   "claude error: Claude Code can't use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly)"
+  ]
  }
 ]
